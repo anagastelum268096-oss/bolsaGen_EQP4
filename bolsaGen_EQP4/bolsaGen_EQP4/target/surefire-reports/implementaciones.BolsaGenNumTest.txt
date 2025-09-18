@@ -1,0 +1,31 @@
+-------------------------------------------------------------------------------
+Test set: implementaciones.BolsaGenNumTest
+-------------------------------------------------------------------------------
+Tests run: 6, Failures: 0, Errors: 3, Skipped: 0, Time elapsed: 0.161 s <<< FAILURE! -- in implementaciones.BolsaGenNumTest
+implementaciones.BolsaGenNumTest.testSuma -- Time elapsed: 0.070 s <<< ERROR!
+java.lang.ClassCastException: class [Ljava.lang.Object; cannot be cast to class [Ljava.lang.Number; ([Ljava.lang.Object; and [Ljava.lang.Number; are in module java.base of loader 'bootstrap')
+	at implementaciones.BolsaGenNum.suma(BolsaGenNum.java:21)
+	at implementaciones.BolsaGenNumTest.testSuma(BolsaGenNumTest.java:23)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+
+implementaciones.BolsaGenNumTest.testPromedio -- Time elapsed: 0.004 s <<< ERROR!
+java.lang.ClassCastException: class [Ljava.lang.Object; cannot be cast to class [Ljava.lang.Number; ([Ljava.lang.Object; and [Ljava.lang.Number; are in module java.base of loader 'bootstrap')
+	at implementaciones.BolsaGenNum.suma(BolsaGenNum.java:21)
+	at implementaciones.BolsaGenNum.promedio(BolsaGenNum.java:27)
+	at implementaciones.BolsaGenNumTest.testPromedio(BolsaGenNumTest.java:31)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+
+implementaciones.BolsaGenNumTest.testMayores -- Time elapsed: 0.005 s <<< ERROR!
+java.lang.ClassCastException: class [Ljava.lang.Object; cannot be cast to class [Ljava.lang.Number; ([Ljava.lang.Object; and [Ljava.lang.Number; are in module java.base of loader 'bootstrap')
+	at implementaciones.BolsaGenNum.suma(BolsaGenNum.java:21)
+	at implementaciones.BolsaGenNum.promedio(BolsaGenNum.java:27)
+	at implementaciones.BolsaGenNum.mayores(BolsaGenNum.java:31)
+	at implementaciones.BolsaGenNumTest.testMayores(BolsaGenNumTest.java:40)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+
